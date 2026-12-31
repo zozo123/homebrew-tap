@@ -1,27 +1,27 @@
 class Boatfactory < Formula
   desc "Fix coding tasks in disposable Boat sandboxes"
   homepage "https://github.com/zozo123/boat-factory"
-  version "12.0.0"
+  version "12.1.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/zozo123/boat-factory/releases/download/v12.0.0/boatfactory-darwin-arm64"
-      sha256 "9c223ee5636f2d78d24e158f51413ddcd622e93292fec9881913dd20efac90e0"
+      url "https://github.com/zozo123/boat-factory/releases/download/v12.1.0/boatfactory-darwin-arm64"
+      sha256 "d76275b22b01b82356ebcb11222bc746644a1485d7ccae8e01c77b90873ab941"
     end
     on_intel do
-      url "https://github.com/zozo123/boat-factory/releases/download/v12.0.0/boatfactory-darwin-amd64"
-      sha256 "19c652d42c7097707ee08fffd43473b2ea96799ad42abef8083cb4ce06f2646d"
+      url "https://github.com/zozo123/boat-factory/releases/download/v12.1.0/boatfactory-darwin-amd64"
+      sha256 "097123ac3f5e710ae4960e62b063f17285da0e606e6006aed7051e176aeb312e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zozo123/boat-factory/releases/download/v12.0.0/boatfactory-linux-arm64"
-      sha256 "ff2e11b9f032341a3022a54bb92e0eb6b3a3a10c9ec1affa4f2797611de9565c"
+      url "https://github.com/zozo123/boat-factory/releases/download/v12.1.0/boatfactory-linux-arm64"
+      sha256 "824c855d84cfb50ef72d3b0c0048aa7fb4e31650c15975fc72aa9ad6b1fca4a5"
     end
     on_intel do
-      url "https://github.com/zozo123/boat-factory/releases/download/v12.0.0/boatfactory-linux-amd64"
-      sha256 "be6aeab512b30adab0cb9e3cd2e25523e54a792108e7f3eabeebcccce649659d"
+      url "https://github.com/zozo123/boat-factory/releases/download/v12.1.0/boatfactory-linux-amd64"
+      sha256 "3465f24fefe5616abbd0177ec09559e99a993fa1a0ef63b72fc7c4dfff672a0c"
     end
   end
 
